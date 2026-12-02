@@ -1,5 +1,6 @@
 package com.krzyzowski.knowledgeboost.quote
 
+import com.krzyzowski.knowledgeboost.content.ScheduledQuotes
 import com.krzyzowski.knowledgeboost.content.TopicLibraryStore
 import com.krzyzowski.knowledgeboost.data.DailyQuoteHistoryStore
 import com.krzyzowski.knowledgeboost.data.DailyQuoteStore
@@ -15,6 +16,7 @@ class DailyQuoteRecorder(
     private val anchor: DailyQuoteStore,
     private val library: TopicLibraryStore,
     private val today: Today,
+    private val scheduled: ScheduledQuotes = ScheduledQuotes(),
 ) {
     private val currentState = MutableStateFlow(QuoteHistoryState())
     val state = currentState.asStateFlow()
@@ -33,7 +35,7 @@ class DailyQuoteRecorder(
                     return@collect
                 }
                 val quotes = if (folder.error != null) knownQuotes else library.library.value.quotes
-                currentState.value = QuoteHistoryState(store.record(start, day, quotes))
+                currentState.value = QuoteHistoryState(store.record(start, day, quotes, scheduled))
             }
         } catch (error: IOException) {
             currentState.value = currentState.value.copy(error = error.message ?: error.javaClass.simpleName)

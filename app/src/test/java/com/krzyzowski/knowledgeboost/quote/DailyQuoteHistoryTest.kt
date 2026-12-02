@@ -2,6 +2,7 @@ package com.krzyzowski.knowledgeboost.quote
 
 import com.krzyzowski.knowledgeboost.content.ContentBuilder
 import com.krzyzowski.knowledgeboost.content.DailyQuoteParser
+import com.krzyzowski.knowledgeboost.content.ScheduledQuotes
 import com.krzyzowski.knowledgeboost.time.FakeClock
 import com.krzyzowski.knowledgeboost.time.Today
 import org.junit.Assert.assertEquals
@@ -11,6 +12,7 @@ import org.junit.Test
 import java.io.File
 import java.time.Instant
 import java.time.LocalDate
+import java.time.MonthDay
 import java.time.ZoneId
 
 class DailyQuoteHistoryTest {
@@ -20,15 +22,15 @@ class DailyQuoteHistoryTest {
     private val json = DailyQuoteHistoryJson()
 
     @Test
-    fun `upgrade reconstructs every earlier date using all 30 supplied quotes for three complete cycles`() {
+    fun `upgrade reconstructs every earlier date using all 31 supplied quotes for three complete cycles`() {
         val supplied = DailyQuoteParser().parse(File("src/main/assets/daily-quotes.json").readText())
-        val history = DailyQuoteHistory().record(start, start.plusDays(89), supplied)
+        val history = DailyQuoteHistory().record(start, start.plusDays(92), supplied)
 
-        assertEquals(90, history.days.size)
+        assertEquals(93, history.days.size)
         assertEquals(start, history.firstDay)
-        repeat(90) { offset -> assertEquals(supplied[offset % 30], history.days[start.plusDays(offset.toLong())]) }
+        repeat(93) { offset -> assertEquals(supplied[offset % 31], history.days[start.plusDays(offset.toLong())]) }
         assertFalse(history.days.containsKey(start.minusDays(1)))
-        assertFalse(history.days.containsKey(start.plusDays(90)))
+        assertFalse(history.days.containsKey(start.plusDays(93)))
     }
 
     @Test
@@ -107,5 +109,20 @@ class DailyQuoteHistoryTest {
             assertThrows("Expected invalid history: $invalid", IllegalArgumentException::class.java) { json.decode(invalid) }
         }
         assertThrows(IllegalArgumentException::class.java) { DailyQuoteHistory().record(start, start, emptyList()) }
+    }
+
+    @Test
+    fun `a dated quote replaces a saved rotation quote while other days keep their saved quote`() {
+        val december = LocalDate.parse("2026-12-02")
+        val dated = ContentBuilder.quote("Dated")
+        val scheduled = ScheduledQuotes(mapOf(MonthDay.from(december) to dated))
+        val saved = DailyQuoteHistory().record(december.minusDays(1), december, original)
+        assertEquals(original[1], saved.days[december])
+
+        val updated = saved.record(december.minusDays(1), december.plusDays(1), replacement, scheduled)
+
+        assertEquals(dated, updated.days[december])
+        assertEquals(original[0], updated.days[december.minusDays(1)])
+        assertEquals(original[2], updated.days[december.plusDays(1)])
     }
 }

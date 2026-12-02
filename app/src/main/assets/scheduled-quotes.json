@@ -1,0 +1,665 @@
+{
+  "quotes": [
+    {
+      "day": "12-02",
+      "author": "Marcus Aurelius",
+      "text": "What lies outside your mind has no power over it. Understand this, and you will regain your peace.",
+      "polish": "To, co znajduje się poza twoim umysłem, nie ma nad nim władzy. Zrozum to, a odzyskasz spokój.",
+      "source": "Meditations, Book VII, 2",
+      "context": "Nie kontrolujesz świata, ale możesz kontrolować swoją reakcję na niego."
+    },
+    {
+      "day": "12-03",
+      "author": "Marcus Aurelius",
+      "text": "Your mind becomes like the thoughts you habitually entertain, for the soul takes on the colour of its thoughts.",
+      "polish": "Jakie są twoje codzienne myśli, taki będzie twój umysł. Dusza bowiem zabarwia się kolorem myśli.",
+      "source": "Meditations, Book V, 16",
+      "context": "To, czym karmisz swój umysł każdego dnia, kształtuje twoją osobowość."
+    },
+    {
+      "day": "12-04",
+      "author": "Marcus Aurelius",
+      "text": "If something external causes you distress, it is not the thing itself that troubles you, but your judgment of it. And that judgment can be changed.",
+      "polish": "Jeżeli cierpisz z powodu czegoś zewnętrznego, to nie sama rzecz cię niepokoi, lecz twój osąd na jej temat. A ten możesz zmienić.",
+      "source": "Meditations, Book VIII, 47",
+      "context": "Oddzielaj fakty od własnych interpretacji."
+    },
+    {
+      "day": "12-05",
+      "author": "Marcus Aurelius",
+      "text": "Nowhere can a person find a more peaceful retreat than within their own soul.",
+      "polish": "Nigdzie człowiek nie znajdzie spokojniejszego schronienia niż we własnej duszy.",
+      "source": "Meditations, Book IV, 3",
+      "context": "Spokój wewnętrzny nie musi zależeć od otoczenia."
+    },
+    {
+      "day": "12-06",
+      "author": "Marcus Aurelius",
+      "text": "Remove the belief that you have been harmed, and the feeling of harm disappears.",
+      "polish": "Usuń przekonanie, że zostałeś skrzywdzony, a zniknie poczucie krzywdy.",
+      "source": "Meditations, Book IV, 7",
+      "context": "Dotyczy przede wszystkim psychicznego przeżywania zdarzeń, a nie zaprzeczania rzeczywistej krzywdzie."
+    },
+    {
+      "day": "12-07",
+      "author": "Marcus Aurelius",
+      "text": "Do not act as though you were going to live ten thousand years. Death is near. While you live and have the power, be good.",
+      "polish": "Nie postępuj tak, jakbyś miał żyć dziesięć tysięcy lat. Śmierć jest blisko. Dopóki żyjesz i możesz, bądź dobrym człowiekiem.",
+      "source": "Meditations, Book IV, 17",
+      "context": "Memento mori – świadomość śmierci pomaga właściwie ustalić priorytety."
+    },
+    {
+      "day": "12-08",
+      "author": "Marcus Aurelius",
+      "text": "No one can lose the past or the future. How can anyone lose what they do not possess?",
+      "polish": "Nikt nie może utracić przeszłości ani przyszłości. Jak bowiem można utracić coś, czego się nie posiada?",
+      "source": "Meditations, Book II, 14",
+      "context": "Jedyny czas, którym rzeczywiście dysponujesz, to teraźniejszość."
+    },
+    {
+      "day": "12-09",
+      "author": "Marcus Aurelius",
+      "text": "Act, speak and think as someone who could depart from life at any moment.",
+      "polish": "Czyń wszystko, mów i myśl tak, jak człowiek, który w każdej chwili może odejść z życia.",
+      "source": "Meditations, Book II, 11",
+      "context": "Nie odkładaj życia zgodnego z własnymi wartościami."
+    },
+    {
+      "day": "12-10",
+      "author": "Marcus Aurelius",
+      "text": "Perfection of character consists in living each day as if it were your last, without haste, inactivity or pretence.",
+      "polish": "Doskonałość charakteru polega na tym, by każdy dzień przeżyć jak ostatni – bez pośpiechu, bez bezczynności i bez udawania.",
+      "source": "Meditations, Book VII, 69",
+      "context": "Żyj intensywnie, ale nie chaotycznie."
+    },
+    {
+      "day": "12-11",
+      "author": "Marcus Aurelius",
+      "text": "Whoever seeks fame after death forgets that everyone who remembers them will also die.",
+      "polish": "Ten, kto zabiega o sławę po śmierci, zapomina, że wszyscy, którzy będą o nim pamiętać, również umrą.",
+      "source": "Meditations, Book IV, 19",
+      "context": "Nie podporządkowuj swojego życia potrzebie uznania."
+    },
+    {
+      "day": "12-12",
+      "author": "Marcus Aurelius",
+      "text": "Waste no more time discussing what a good person should be. Be one.",
+      "polish": "Nie trać więcej czasu na rozważanie, jaki powinien być dobry człowiek. Po prostu nim bądź.",
+      "source": "Meditations, Book X, 16",
+      "context": "Charakter buduje się poprzez czyny, a nie deklaracje."
+    },
+    {
+      "day": "12-13",
+      "author": "Marcus Aurelius",
+      "text": "When you rise reluctantly in the morning, remind yourself that you are getting up to do the work of a human being. Were you created merely to lie warm beneath the blankets?",
+      "polish": "Gdy rano niechętnie wstajesz, przypomnij sobie, że budzisz się, aby wykonywać pracę człowieka. Czy zostałeś stworzony tylko po to, by leżeć w cieple pod kołdrą?",
+      "source": "Meditations, Book V, 1",
+      "context": "Obowiązki i rozwój są ważniejsze niż chwilowa wygoda."
+    },
+    {
+      "day": "12-14",
+      "author": "Marcus Aurelius",
+      "text": "The mind transforms obstacles into assistance. What obstructs action can advance action, and what stands in the way can become the way.",
+      "polish": "Umysł przekształca przeszkody w pomoc. To, co utrudnia działanie, może wspierać działanie, a to, co stoi na drodze, może stać się drogą.",
+      "source": "Meditations, Book V, 20",
+      "context": "Trudności mogą stać się okazją do rozwoju umiejętności i charakteru."
+    },
+    {
+      "day": "12-15",
+      "author": "Marcus Aurelius",
+      "text": "At every moment, concentrate on what you are doing. Perform your task with dignity, care and justice, as though it were the last act of your life.",
+      "polish": "W każdej chwili skup się na tym, co robisz. Wykonuj swoje zadanie z godnością, starannością i sprawiedliwością, jak gdyby było ostatnim w twoim życiu.",
+      "source": "Meditations, Book II, 5",
+      "context": "Skupienie i jakość działania są ważniejsze niż bezmyślny pośpiech."
+    },
+    {
+      "day": "12-16",
+      "author": "Marcus Aurelius",
+      "text": "Do not assume that something is impossible for a human being merely because it is difficult for you. If it is humanly possible, consider it possible for yourself.",
+      "polish": "Nie sądź, że coś jest niemożliwe dla człowieka tylko dlatego, że tobie sprawia trudność. Jeżeli jest możliwe dla człowieka, uznaj, że jest możliwe również dla ciebie.",
+      "source": "Meditations, Book VI, 19",
+      "context": "Nie myl obecnego poziomu umiejętności z granicą własnego potencjału."
+    },
+    {
+      "day": "12-17",
+      "author": "Marcus Aurelius",
+      "text": "Begin the day by telling yourself: I will meet people who are ungrateful, arrogant, deceitful and envious. Yet I cannot hate them, for we were made to work together.",
+      "polish": "Zaczynając dzień, powiedz sobie: spotkam ludzi niewdzięcznych, aroganckich, podstępnych i zawistnych. Nie mogę jednak ich nienawidzić, ponieważ zostaliśmy stworzeni do współpracy.",
+      "source": "Meditations, Book II, 1",
+      "context": "Realistyczne oczekiwania wobec ludzi pomagają zachować cierpliwość."
+    },
+    {
+      "day": "12-18",
+      "author": "Marcus Aurelius",
+      "text": "The best revenge is not to become like the person who wronged you.",
+      "polish": "Najlepszą zemstą jest nie stać się podobnym do tego, kto wyrządził ci krzywdę.",
+      "source": "Meditations, Book VI, 6",
+      "context": "Nie pozwól, aby cudze zachowanie zniszczyło twój charakter."
+    },
+    {
+      "day": "12-19",
+      "author": "Marcus Aurelius",
+      "text": "How much more painful are the consequences of anger and irritation than the events that caused them.",
+      "polish": "O ileż dotkliwsze są skutki gniewu i rozdrażnienia niż przyczyny, które je wywołały.",
+      "source": "Meditations, Book XI, 18",
+      "context": "Nie powiększaj problemu własną reakcją."
+    },
+    {
+      "day": "12-20",
+      "author": "Marcus Aurelius",
+      "text": "Remember that you make many mistakes yourself and are just as human as those you judge.",
+      "polish": "Pamiętaj, że sam popełniasz wiele błędów i jesteś takim samym człowiekiem jak ci, których osądzasz.",
+      "source": "Meditations, Book XI, 18",
+      "context": "Świadomość własnych niedoskonałości uczy pokory."
+    },
+    {
+      "day": "12-21",
+      "author": "Marcus Aurelius",
+      "text": "What is not good for the hive is not good for the bee.",
+      "polish": "Co nie jest dobre dla roju, nie jest również dobre dla pszczoły.",
+      "source": "Meditations, Book VI, 54",
+      "context": "Dobro jednostki jest powiązane z dobrem społeczności, do której należy."
+    },
+    {
+      "day": "12-22",
+      "author": "Marcus Aurelius",
+      "text": "Do not say: how unfortunate that this happened to me. Say instead: how fortunate that, despite what happened, I can remain unbroken.",
+      "polish": "Nie mów: jakie to nieszczęście, że mnie to spotkało. Powiedz raczej: jakie to szczęście, że mimo tego, co mnie spotkało, potrafię pozostać niezłamany.",
+      "source": "Meditations, Book IV, 49",
+      "context": "Nie zawsze wybierasz okoliczności, ale możesz wybrać swoją postawę."
+    },
+    {
+      "day": "12-23",
+      "author": "Marcus Aurelius",
+      "text": "Love what happens to you and what has been woven into your fate. What could be more suited to you?",
+      "polish": "Kochaj to, co cię spotyka i co zostało wpisane w twój los. Cóż bowiem mogłoby być dla ciebie bardziej odpowiednie?",
+      "source": "Meditations, Book VII, 57",
+      "context": "Amor fati – akceptacja rzeczywistości zamiast bezustannego buntu przeciwko niej."
+    },
+    {
+      "day": "12-24",
+      "author": "Marcus Aurelius",
+      "text": "Do not let the thought of your entire life overwhelm you. With each event, ask yourself what exactly makes it so difficult to endure.",
+      "polish": "Nie pozwól, aby myśl o całym twoim życiu cię przytłoczyła. Przy każdym zdarzeniu zapytaj siebie, co właściwie jest w nim tak trudnego do zniesienia.",
+      "source": "Meditations, Book VIII, 36",
+      "context": "Rozwiązuj problemy pojedynczo, zamiast przeżywać wszystkie przyszłe trudności naraz."
+    },
+    {
+      "day": "12-25",
+      "author": "Marcus Aurelius",
+      "text": "Be like the rock against which the waves continually break. It stands unmoved, while the turbulent waters around it gradually subside.",
+      "polish": "Bądź jak skała, o którą nieustannie rozbijają się fale. Ona stoi niewzruszona, a wzburzone wody wokół niej stopniowo się uspokajają.",
+      "source": "Meditations, Book IV, 49",
+      "context": "Siła psychiczna polega na zachowaniu równowagi pośród chaosu."
+    },
+    {
+      "day": "12-26",
+      "author": "Marcus Aurelius",
+      "text": "Are you afraid of change? What can come into existence without change? Is anything more natural to the universe?",
+      "polish": "Czy obawiasz się zmiany? Cóż może powstać bez zmiany? Czy istnieje coś bliższego naturze świata?",
+      "source": "Meditations, Book VII, 18",
+      "context": "Zmiana nie jest zakłóceniem życia – jest jego nieodłączną częścią."
+    },
+    {
+      "day": "12-27",
+      "author": "Marcus Aurelius",
+      "text": "If someone can show me that I am mistaken in thought or action, I will gladly change. For I seek the truth, which has never harmed anyone.",
+      "polish": "Jeżeli ktoś potrafi wykazać, że myślę lub postępuję niewłaściwie, chętnie się zmienię. Szukam bowiem prawdy, która nigdy nikomu nie wyrządziła krzywdy.",
+      "source": "Meditations, Book VI, 21",
+      "context": "Prawda jest ważniejsza niż własne ego i potrzeba posiadania racji."
+    },
+    {
+      "day": "12-28",
+      "author": "Marcus Aurelius",
+      "text": "With every action and every thought, ask yourself: is this necessary? Removing what is unnecessary brings greater tranquillity.",
+      "polish": "Przy każdej czynności i każdej myśli zapytaj siebie: czy jest to konieczne? Usunięcie tego, co zbędne, przynosi więcej spokoju.",
+      "source": "Meditations, Book IV, 24",
+      "context": "Eliminuj zbędne obowiązki, rozproszenia i zmartwienia."
+    },
+    {
+      "day": "12-29",
+      "author": "Marcus Aurelius",
+      "text": "If you have done something good and another person has benefited from it, why seek a third thing: recognition or reward?",
+      "polish": "Jeżeli uczyniłeś coś dobrego, a drugi człowiek odniósł z tego korzyść, dlaczego oczekujesz jeszcze czegoś trzeciego – uznania lub nagrody?",
+      "source": "Meditations, Book VII, 73",
+      "context": "Dobry czyn sam w sobie stanowi wystarczającą wartość."
+    },
+    {
+      "day": "12-30",
+      "author": "Marcus Aurelius",
+      "text": "If it is not right, do not do it. If it is not true, do not say it.",
+      "polish": "Jeżeli coś nie jest słuszne, nie czyń tego. Jeżeli coś nie jest prawdziwe, nie mów tego.",
+      "source": "Meditations, Book XII, 17",
+      "context": "Prosta i uniwersalna zasada moralna."
+    },
+    {
+      "day": "12-31",
+      "author": "Marcus Aurelius",
+      "text": "Fear not that one day you will cease to live, but that you have not yet begun to live in accordance with nature.",
+      "polish": "Obawiaj się nie tego, że pewnego dnia przestaniesz żyć, lecz tego, że jeszcze nie zacząłeś żyć zgodnie z naturą.",
+      "source": "Meditations, Book XII, 1",
+      "context": "Życie zgodne z naturą oznacza w stoicyzmie życie zgodne z rozumem, cnotą i naszą społeczną naturą."
+    },
+    {
+      "day": "01-01",
+      "author": "Seneca",
+      "text": "The greatest obstacle to living is expectation, which makes us dependent on tomorrow and deprives us of today.",
+      "polish": "Największą przeszkodą w życiu jest oczekiwanie, które uzależnia nas od jutra i pozbawia dnia dzisiejszego.",
+      "source": "On the Shortness of Life, IX"
+    },
+    {
+      "day": "01-02",
+      "author": "Seneca",
+      "text": "Reclaim yourself. Gather and protect the time that has been taken from you, stolen from you, or allowed to slip away.",
+      "polish": "Odzyskaj siebie dla siebie. Zbieraj i chroń czas, który dotychczas ci zabierano, kradziono lub który sam traciłeś.",
+      "source": "Moral Letters to Lucilius, 1"
+    },
+    {
+      "day": "01-03",
+      "author": "Seneca",
+      "text": "Do not assume that someone has lived long merely because they have grey hair and wrinkles. Perhaps they have existed long without truly living.",
+      "polish": "Nie sądź, że ktoś żył długo tylko dlatego, że ma siwe włosy i zmarszczki. Być może długo istniał, ale nie żył długo.",
+      "source": "On the Shortness of Life, VII"
+    },
+    {
+      "day": "01-04",
+      "author": "Seneca",
+      "text": "People carefully guard their possessions, yet squander their time, the very thing they should preserve most carefully.",
+      "polish": "Ludzie pilnie strzegą swojego majątku, lecz gdy chodzi o marnowanie czasu, okazują się niezwykle rozrzutni w tym, w czym powinni być najbardziej oszczędni.",
+      "source": "On the Shortness of Life, III"
+    },
+    {
+      "day": "01-05",
+      "author": "Seneca",
+      "text": "Throughout life, we must learn how to live and, perhaps more surprisingly, throughout life we must learn how to die.",
+      "polish": "Przez całe życie trzeba uczyć się żyć, a co może jeszcze bardziej zaskakiwać – przez całe życie trzeba uczyć się umierać.",
+      "source": "On the Shortness of Life, VII"
+    },
+    {
+      "day": "01-06",
+      "author": "Seneca",
+      "text": "Whoever can say each day that they have lived their life can welcome the following day as a gift.",
+      "polish": "Ten, kto każdego dnia potrafi powiedzieć, że przeżył swoje życie, może przyjąć następny dzień jako dar.",
+      "source": "Moral Letters to Lucilius, 12"
+    },
+    {
+      "day": "01-07",
+      "author": "Seneca",
+      "text": "While postponing life, we allow life itself to pass us by.",
+      "polish": "Odkładając życie na później, pozwalamy, by życie przeminęło.",
+      "source": "Moral Letters to Lucilius, 1"
+    },
+    {
+      "day": "01-08",
+      "author": "Seneca",
+      "text": "It is not the person who has little who is poor, but the person who desires more.",
+      "polish": "Biedny jest nie ten, kto ma niewiele, lecz ten, kto pragnie więcej.",
+      "source": "Moral Letters to Lucilius, 2"
+    },
+    {
+      "day": "01-09",
+      "author": "Epicurus (quoted by Seneca)",
+      "text": "If you wish to make someone rich, do not increase their possessions; reduce their desires.",
+      "polish": "Jeżeli chcesz uczynić człowieka bogatym, nie powiększaj jego majątku, lecz ogranicz jego pragnienia.",
+      "source": "Moral Letters to Lucilius, 21",
+      "context": "Seneka przytacza tutaj myśl Epikura, z którą się zgadza. Właściwa atrybucja: Epikur, cytowany przez Senekę."
+    },
+    {
+      "day": "01-10",
+      "author": "Seneca",
+      "text": "Set aside a few days during which you live on the simplest food and clothing, asking yourself: was this what I feared?",
+      "polish": "Wyznacz sobie kilka dni, podczas których zadowolisz się najprostszym jedzeniem i ubraniem, pytając siebie: czy właśnie tego się obawiałem?",
+      "source": "Moral Letters to Lucilius, 18",
+      "context": "Dobrowolny dyskomfort jako ćwiczenie niezależności od wygody."
+    },
+    {
+      "day": "01-11",
+      "author": "Seneca",
+      "text": "Let our lives be better than those of the crowd, without making a spectacle of being different.",
+      "polish": "Niech nasze życie będzie lepsze od życia tłumu, ale nie przeciwne mu na pokaz.",
+      "source": "Moral Letters to Lucilius, 5"
+    },
+    {
+      "day": "01-12",
+      "author": "Seneca",
+      "text": "Learn to find joy within yourself.",
+      "polish": "Naucz się czerpać radość z samego siebie.",
+      "source": "Moral Letters to Lucilius, 23"
+    },
+    {
+      "day": "01-13",
+      "author": "Seneca",
+      "text": "You must change your state of mind, not your surroundings.",
+      "polish": "Musisz zmienić swój umysł, a nie miejsce pobytu.",
+      "source": "Moral Letters to Lucilius, 28",
+      "context": "Zmiana otoczenia nie rozwiąże problemów, które nosimy w sobie."
+    },
+    {
+      "day": "01-14",
+      "author": "Seneca",
+      "text": "We suffer more often in imagination than in reality.",
+      "polish": "Częściej cierpimy w wyobraźni niż w rzeczywistości.",
+      "source": "Moral Letters to Lucilius, 13"
+    },
+    {
+      "day": "01-15",
+      "author": "Seneca",
+      "text": "Do not be miserable before misfortune arrives. What you fear may never happen.",
+      "polish": "Nie bądź nieszczęśliwy przed nadejściem nieszczęścia. To, czego obawiasz się jako nadchodzącego, może nigdy się nie wydarzyć.",
+      "source": "Moral Letters to Lucilius, 13"
+    },
+    {
+      "day": "01-16",
+      "author": "Seneca",
+      "text": "Fire tests gold; adversity tests courageous people.",
+      "polish": "Ogień wystawia na próbę złoto, a przeciwności losu – odważnych ludzi.",
+      "source": "On Providence, V"
+    },
+    {
+      "day": "01-17",
+      "author": "Seneca",
+      "text": "I consider you unfortunate because you have never faced misfortune. You have lived without an opponent, so nobody knows what you are capable of, not even you.",
+      "polish": "Uważam cię za nieszczęśliwego, ponieważ nigdy nie spotkało cię nieszczęście. Przeżyłeś życie bez przeciwnika, więc nikt nie wie, do czego jesteś zdolny – nawet ty sam.",
+      "source": "On Providence, IV"
+    },
+    {
+      "day": "01-18",
+      "author": "Seneca",
+      "text": "It is not because things are difficult that we lack courage; they are difficult because we do not dare to attempt them.",
+      "polish": "Nie dlatego nie mamy odwagi, że rzeczy są trudne. Są trudne, ponieważ nie mamy odwagi się ich podjąć.",
+      "source": "Moral Letters to Lucilius, 104"
+    },
+    {
+      "day": "01-19",
+      "author": "Cleanthes (quoted by Seneca)",
+      "text": "Fate leads those who follow willingly and drags those who resist.",
+      "polish": "Los prowadzi tych, którzy chcą za nim podążać, a ciągnie tych, którzy się opierają.",
+      "source": "Moral Letters to Lucilius, 107",
+      "context": "Seneka przytacza i tłumaczy myśl stoika Kleantesa. Akceptacja nie oznacza bezczynności, lecz rozpoznanie granic własnego wpływu."
+    },
+    {
+      "day": "01-20",
+      "author": "Seneca",
+      "text": "Before forming a friendship, judge the person. Once they become your friend, trust them.",
+      "polish": "Zanim nawiążesz przyjaźń, osądź człowieka. Gdy już stanie się twoim przyjacielem, zaufaj mu.",
+      "source": "Moral Letters to Lucilius, 3"
+    },
+    {
+      "day": "01-21",
+      "author": "Seneca",
+      "text": "Associate with people who can make you better. Welcome those whom you can make better in return.",
+      "polish": "Przebywaj z ludźmi, którzy mogą uczynić cię lepszym. Przyjmuj do swojego grona tych, których sam możesz uczynić lepszymi.",
+      "source": "Moral Letters to Lucilius, 7"
+    },
+    {
+      "day": "01-22",
+      "author": "Seneca",
+      "text": "People learn by teaching others.",
+      "polish": "Ludzie uczą się, kiedy uczą innych.",
+      "source": "Moral Letters to Lucilius, 7"
+    },
+    {
+      "day": "01-23",
+      "author": "Seneca",
+      "text": "No one can live happily while thinking only of themselves and turning everything to their own advantage. You must live for others if you wish to live for yourself.",
+      "polish": "Nikt nie może żyć szczęśliwie, jeżeli myśli wyłącznie o sobie i wszystko podporządkowuje własnej korzyści. Musisz żyć dla innych, jeżeli chcesz żyć dla siebie.",
+      "source": "Moral Letters to Lucilius, 48"
+    },
+    {
+      "day": "01-24",
+      "author": "Seneca",
+      "text": "If wisdom were offered to me on condition that I keep it entirely to myself, I would refuse it. No good thing is truly enjoyable unless it can be shared.",
+      "polish": "Gdyby dano mi mądrość pod warunkiem, że zachowam ją wyłącznie dla siebie, odrzuciłbym ją. Żadna dobra rzecz nie jest przyjemna, jeżeli nie można się nią dzielić.",
+      "source": "Moral Letters to Lucilius, 6"
+    },
+    {
+      "day": "01-25",
+      "author": "Seneca",
+      "text": "Treat those beneath you as you would wish those above you to treat you.",
+      "polish": "Postępuj z ludźmi stojącymi niżej od ciebie tak, jak chciałbyś, aby ludzie stojący wyżej postępowali z tobą.",
+      "source": "Moral Letters to Lucilius, 47",
+      "context": "Seneka pisze o traktowaniu niewolników w starożytnym Rzymie. Podkreśla ich człowieczeństwo niezależnie od statusu społecznego."
+    },
+    {
+      "day": "01-26",
+      "author": "Seneca",
+      "text": "Philosophy teaches us to act, not merely to speak.",
+      "polish": "Filozofia uczy nas działać, a nie mówić.",
+      "source": "Moral Letters to Lucilius, 20"
+    },
+    {
+      "day": "01-27",
+      "author": "Seneca",
+      "text": "The road through instruction is long; the road through example is short and effective.",
+      "polish": "Długa jest droga przez pouczenia, krótka i skuteczna przez przykłady.",
+      "source": "Moral Letters to Lucilius, 6"
+    },
+    {
+      "day": "01-28",
+      "author": "Epicurus (quoted by Seneca)",
+      "text": "Recognising your own faults is the beginning of recovery.",
+      "polish": "Uświadomienie sobie własnych błędów jest początkiem uzdrowienia.",
+      "source": "Moral Letters to Lucilius, 28",
+      "context": "Kolejna myśl Epikura przytoczona przez Senekę."
+    },
+    {
+      "day": "01-29",
+      "author": "Seneca",
+      "text": "No wind is favourable to someone who does not know which harbour they are sailing towards.",
+      "polish": "Żaden wiatr nie sprzyja temu, kto nie wie, do którego portu zmierza.",
+      "source": "Moral Letters to Lucilius, 71"
+    },
+    {
+      "day": "01-30",
+      "author": "Seneca",
+      "text": "What fault have you corrected today? What weakness have you resisted? In what way have you become better?",
+      "polish": "Jaką swoją wadę dzisiaj uleczyłeś? Jakiemu błędowi się przeciwstawiłeś? Pod jakim względem stałeś się lepszy?",
+      "source": "On Anger, III, 36",
+      "context": "Seneka opisuje praktykę wieczornej autorefleksji stosowaną przez filozofa Sekstiusza."
+    },
+    {
+      "day": "01-31",
+      "author": "Seneca",
+      "text": "Truth is open to everyone. No one has yet claimed it entirely, and much of it remains for future generations to discover.",
+      "polish": "Prawda jest dostępna dla wszystkich. Nikt jeszcze nie objął jej w posiadanie, a znaczna jej część pozostaje do odkrycia przyszłym pokoleniom.",
+      "source": "Moral Letters to Lucilius, 33"
+    },
+    {
+      "day": "02-01",
+      "author": "Erich Fromm",
+      "text": "Instead of wondering how to make someone love us, we should ask how to become capable of loving.",
+      "polish": "Zamiast zastanawiać się, jak sprawić, by ktoś nas pokochał, powinniśmy zastanowić się, jak samemu nauczyć się kochać.",
+      "source": "Paraphrase: The Art of Loving (1956), I"
+    },
+    {
+      "day": "02-02",
+      "author": "Erich Fromm",
+      "text": "Finding the right person cannot replace the ability to love.",
+      "polish": "Znalezienie odpowiedniego człowieka nie zastąpi umiejętności kochania.",
+      "source": "Paraphrase: The Art of Loving, I"
+    },
+    {
+      "day": "02-03",
+      "author": "Erich Fromm",
+      "text": "The intensity of falling in love may reveal more about our previous loneliness than about the depth of our love.",
+      "polish": "Intensywność zakochania może świadczyć bardziej o wcześniejszej samotności niż o głębi miłości.",
+      "source": "Paraphrase: The Art of Loving, I"
+    },
+    {
+      "day": "02-04",
+      "author": "Erich Fromm",
+      "text": "The capacity to love should not be confined to a single person. It is a way of relating to the world.",
+      "polish": "Zdolność kochania nie powinna ograniczać się do jednej osoby. Jest sposobem odnoszenia się do świata.",
+      "source": "Paraphrase: The Art of Loving, II.3"
+    },
+    {
+      "day": "02-05",
+      "author": "Erich Fromm",
+      "text": "Among the most valuable things we can offer another person are our presence, curiosity, knowledge and joy in living.",
+      "polish": "Najcenniejsze, co możemy ofiarować drugiemu człowiekowi, to nasza obecność, zainteresowanie, wiedza i radość życia.",
+      "source": "Paraphrase: The Art of Loving, II.1"
+    },
+    {
+      "day": "02-06",
+      "author": "Erich Fromm",
+      "text": "Mature intimacy allows two people to become united without surrendering their individual identities.",
+      "polish": "Dojrzała bliskość pozwala dwojgu ludziom stworzyć jedność bez rezygnowania z własnej tożsamości.",
+      "source": "Paraphrase: The Art of Loving, II.1"
+    },
+    {
+      "day": "02-07",
+      "author": "Erich Fromm",
+      "text": "In an immature relationship, need is the reason for love. In a mature relationship, love gives meaning to that need.",
+      "polish": "W niedojrzałej relacji potrzeba drugiego człowieka jest przyczyną miłości. W dojrzałej relacji miłość nadaje tej potrzebie znaczenie.",
+      "source": "Paraphrase: The Art of Loving, II.2"
+    },
+    {
+      "day": "02-08",
+      "author": "Erich Fromm",
+      "text": "Loving someone means actively supporting their well-being and growth rather than remaining a passive observer of their life.",
+      "polish": "Kochając człowieka, angażujemy się w jego dobro i rozwój, zamiast pozostawać obojętnymi obserwatorami jego życia.",
+      "source": "Paraphrase: The Art of Loving, II.1"
+    },
+    {
+      "day": "02-09",
+      "author": "Erich Fromm",
+      "text": "Responsibility towards another person arises from a willingness to recognise their needs, not from obligation imposed upon us.",
+      "polish": "Odpowiedzialność wobec drugiego człowieka nie wynika z przymusu, lecz z dobrowolnej gotowości do dostrzegania jego potrzeb.",
+      "source": "Paraphrase: The Art of Loving, II.1"
+    },
+    {
+      "day": "02-10",
+      "author": "Erich Fromm",
+      "text": "To love with respect is to allow another person to grow according to their own nature rather than our expectations.",
+      "polish": "Kochać z szacunkiem to pozwolić drugiemu człowiekowi rozwijać się według jego własnej natury, a nie według naszych oczekiwań.",
+      "source": "Paraphrase: The Art of Loving, II.1"
+    },
+    {
+      "day": "02-11",
+      "author": "Erich Fromm",
+      "text": "Care that disregards another person's freedom can easily turn into control.",
+      "polish": "Troska pozbawiona szacunku dla wolności drugiego człowieka może łatwo przerodzić się w kontrolę.",
+      "source": "Paraphrase: The Art of Loving, II.1"
+    },
+    {
+      "day": "02-12",
+      "author": "Erich Fromm",
+      "text": "We cannot truly understand another person while seeing them only through the lens of our own needs.",
+      "polish": "Nie możemy naprawdę zrozumieć człowieka, dopóki patrzymy na niego wyłącznie przez pryzmat własnych potrzeb.",
+      "source": "Paraphrase: The Art of Loving, II.1"
+    },
+    {
+      "day": "02-13",
+      "author": "Erich Fromm",
+      "text": "Another person can be loved but never owned. Attempting to possess their life destroys what makes love valuable.",
+      "polish": "Drugiego człowieka można kochać, ale nie można go posiadać. Próba zawłaszczenia jego życia niszczy to, co czyni miłość wartościową.",
+      "source": "Paraphrase: To Have or to Be? (1976), II"
+    },
+    {
+      "day": "02-14",
+      "author": "Erich Fromm",
+      "text": "Lasting love requires more than emotion. It requires a conscious decision and a willingness to sustain the relationship.",
+      "polish": "Trwała miłość wymaga czegoś więcej niż uczucia. Wymaga świadomej decyzji i gotowości do podtrzymywania więzi.",
+      "source": "Paraphrase: The Art of Loving, II.3.c",
+      "context": "Specjalnie wybrany wpis na walentynki, przypominający, że miłość wykracza poza romantyczne emocje."
+    },
+    {
+      "day": "02-15",
+      "author": "Erich Fromm",
+      "text": "Selfishness does not arise from excessive self-love. It may be an attempt to compensate for its absence.",
+      "polish": "Samolubstwo nie wynika z nadmiaru miłości do siebie. Może być próbą zrekompensowania jej braku.",
+      "source": "Paraphrase: The Art of Loving, II.3.d"
+    },
+    {
+      "day": "02-16",
+      "author": "Erich Fromm",
+      "text": "We should not exclude ourselves from the people to whom we extend care and respect.",
+      "polish": "Nie powinniśmy wykluczać samych siebie z grona ludzi, którym okazujemy troskę i szacunek.",
+      "source": "Paraphrase: The Art of Loving, II.3.d"
+    },
+    {
+      "day": "02-17",
+      "author": "Erich Fromm",
+      "text": "Only when we can remain alone with ourselves can we build intimacy that is more than an escape from loneliness.",
+      "polish": "Dopiero gdy potrafimy pozostawać sami ze sobą, możemy budować bliskość, która nie jest jedynie ucieczką przed samotnością.",
+      "source": "Paraphrase: The Art of Loving, IV"
+    },
+    {
+      "day": "02-18",
+      "author": "Erich Fromm",
+      "text": "Submission to another person may relieve loneliness, but the price of that relief is the loss of personal freedom.",
+      "polish": "Można uwolnić się od samotności poprzez podporządkowanie drugiemu człowiekowi, ale ceną takiego rozwiązania jest utrata własnej wolności.",
+      "source": "Paraphrase: Escape from Freedom (1941), V"
+    },
+    {
+      "day": "02-19",
+      "author": "Erich Fromm",
+      "text": "Freedom is more than the absence of restrictions. It reaches fulfilment through authentic living, creating and loving.",
+      "polish": "Wolność nie polega jedynie na braku ograniczeń. Jej pełnia wyraża się w możliwości autentycznego życia, tworzenia i kochania.",
+      "source": "Paraphrase: Escape from Freedom, VII"
+    },
+    {
+      "day": "02-20",
+      "author": "Erich Fromm",
+      "text": "If we build our identity entirely on what we possess, every loss becomes a threat to who we are.",
+      "polish": "Jeżeli własną tożsamość budujemy wyłącznie na tym, co posiadamy, każda strata staje się zagrożeniem dla tego, kim jesteśmy.",
+      "source": "Paraphrase: To Have or to Be?, IV"
+    },
+    {
+      "day": "02-21",
+      "author": "Erich Fromm",
+      "text": "A person may adapt so completely to the expectations of others that they can no longer distinguish their own desires from those imposed upon them.",
+      "polish": "Człowiek może tak bardzo dostosować się do oczekiwań otoczenia, że przestanie odróżniać własne pragnienia od tych, które mu narzucono.",
+      "source": "Paraphrase: Escape from Freedom, V.3"
+    },
+    {
+      "day": "02-22",
+      "author": "Erich Fromm",
+      "text": "If we engage in something worthwhile only when we feel like it, we will never truly master it. Love is no exception.",
+      "polish": "Jeżeli zajmujemy się czymś wartościowym tylko wtedy, gdy mamy na to ochotę, nigdy nie osiągniemy w tym prawdziwej biegłości. Dotyczy to również miłości.",
+      "source": "Paraphrase: The Art of Loving, IV"
+    },
+    {
+      "day": "02-23",
+      "author": "Erich Fromm",
+      "text": "Being with another person requires our full presence, rather than a mind constantly occupied with what comes next.",
+      "polish": "Bycie z drugim człowiekiem wymaga pełnej obecności, a nie ciągłego myślenia o tym, co będziemy robić później.",
+      "source": "Paraphrase: The Art of Loving, IV"
+    },
+    {
+      "day": "02-24",
+      "author": "Erich Fromm",
+      "text": "Some things cannot be accelerated by willpower alone. Human maturity and the growth of love require time.",
+      "polish": "Niektórych rzeczy nie można przyspieszyć samą siłą woli. Dojrzewanie człowieka i rozwój miłości wymagają czasu.",
+      "source": "Paraphrase: The Art of Loving, IV"
+    },
+    {
+      "day": "02-25",
+      "author": "Erich Fromm",
+      "text": "To truly understand another person, we must accept that reality may differ from what our desires and fears lead us to believe.",
+      "polish": "Aby naprawdę poznać drugiego człowieka, musimy dopuścić możliwość, że świat wygląda inaczej, niż podpowiadają nam nasze pragnienia i obawy.",
+      "source": "Paraphrase: The Art of Loving, IV"
+    },
+    {
+      "day": "02-26",
+      "author": "Erich Fromm",
+      "text": "To have faith in another person is to recognise possibilities within them that have not yet had the chance to develop.",
+      "polish": "Wierzyć w człowieka to dostrzegać w nim możliwości, które jeszcze nie miały okazji się rozwinąć.",
+      "source": "Paraphrase: The Art of Loving, IV"
+    },
+    {
+      "day": "02-27",
+      "author": "Erich Fromm",
+      "text": "The desire for complete security can prevent us from loving. Intimacy requires accepting the risk of disappointment.",
+      "polish": "Pragnienie całkowitego bezpieczeństwa może uniemożliwić nam miłość. Bliskość wymaga zaakceptowania ryzyka rozczarowania.",
+      "source": "Paraphrase: The Art of Loving, IV"
+    },
+    {
+      "day": "02-28",
+      "author": "Erich Fromm",
+      "text": "Love requires a willingness to commit even when we can never be guaranteed that our feelings will be returned.",
+      "polish": "Miłość wymaga gotowości do zaangażowania się, mimo że nigdy nie otrzymamy gwarancji, iż nasze uczucia zostaną odwzajemnione.",
+      "source": "Paraphrase: The Art of Loving, IV"
+    }
+  ]
+}

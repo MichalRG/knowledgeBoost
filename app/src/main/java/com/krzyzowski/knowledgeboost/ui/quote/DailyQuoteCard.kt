@@ -34,6 +34,9 @@ fun DailyQuoteCard(quote: DailyQuote, title: String = stringResource(R.string.qu
                 style = MaterialTheme.typography.bodySmall,
                 modifier = Modifier.testTag("daily_quote_source"),
             )
+            if (quote.context != null) {
+                Text(quote.context, style = MaterialTheme.typography.bodyMedium, modifier = Modifier.testTag("daily_quote_context"))
+            }
         }
     }
 }

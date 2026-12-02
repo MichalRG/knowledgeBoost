@@ -22,12 +22,12 @@ class DailyQuoteCycleTest {
     }
 
     @Test
-    fun `every one of the 30 supplied thoughts appears in order and all three full cycles wrap correctly`() {
+    fun `every one of the 31 supplied thoughts appears in order and all three full cycles wrap correctly`() {
         val supplied = DailyQuoteParser().parse(File("src/main/assets/daily-quotes.json").readText())
-        assertEquals(30, supplied.size)
+        assertEquals(31, supplied.size)
 
-        repeat(90) { day ->
-            assertEquals("day $day", supplied[day % 30], cycle.onDay(supplied, start, start.plusDays(day.toLong())))
+        repeat(93) { day ->
+            assertEquals("day $day", supplied[day % 31], cycle.onDay(supplied, start, start.plusDays(day.toLong())))
         }
     }
 
