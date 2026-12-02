@@ -20,15 +20,15 @@ class DailyQuoteHistoryTest {
     private val json = DailyQuoteHistoryJson()
 
     @Test
-    fun `upgrade reconstructs every earlier date using all 31 supplied quotes for three complete cycles`() {
+    fun `upgrade reconstructs every earlier date using all 30 supplied quotes for three complete cycles`() {
         val supplied = DailyQuoteParser().parse(File("src/main/assets/daily-quotes.json").readText())
-        val history = DailyQuoteHistory().record(start, start.plusDays(92), supplied)
+        val history = DailyQuoteHistory().record(start, start.plusDays(89), supplied)
 
-        assertEquals(93, history.days.size)
+        assertEquals(90, history.days.size)
         assertEquals(start, history.firstDay)
-        repeat(93) { offset -> assertEquals(supplied[offset % 31], history.days[start.plusDays(offset.toLong())]) }
+        repeat(90) { offset -> assertEquals(supplied[offset % 30], history.days[start.plusDays(offset.toLong())]) }
         assertFalse(history.days.containsKey(start.minusDays(1)))
-        assertFalse(history.days.containsKey(start.plusDays(93)))
+        assertFalse(history.days.containsKey(start.plusDays(90)))
     }
 
     @Test

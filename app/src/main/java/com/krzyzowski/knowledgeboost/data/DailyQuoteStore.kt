@@ -20,6 +20,7 @@ class DailyQuoteStore(private val dataStore: DataStore<Preferences>) {
     }
 
     private companion object {
-        val START_DAY = stringPreferencesKey("daily_quote_start_day_v1")
+        // v2 restarts the cycle on 2026-12-02 so the 30 Marcus Aurelius quotes run from number 1 through 2026-12-31.
+        val START_DAY = stringPreferencesKey("daily_quote_start_day_v2")
     }
 }

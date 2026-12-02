@@ -1,190 +1,184 @@
 {
   "quotes": [
     {
-      "author": "Richard Feynman",
-      "text": "The first principle is that you must not fool yourself — and you are the easiest person to fool.",
-      "polish": "Pierwsza zasada brzmi: nie wolno oszukiwać samego siebie — a właśnie siebie najłatwiej oszukać.",
-      "source": "Cargo Cult Science (1974). Wikiquote."
-    },
-    {
-      "author": "George Orwell",
-      "text": "To see what is in front of one's nose needs a constant struggle.",
-      "polish": "Dostrzeganie tego, co mamy tuż przed nosem, wymaga nieustannego wysiłku.",
-      "source": "In Front of Your Nose (1946). Wikiquote."
-    },
-    {
-      "author": "James Baldwin",
-      "text": "Not everything that is faced can be changed; but nothing can be changed until it is faced.",
-      "polish": "Nie wszystko, z czym się zmierzymy, da się zmienić. Ale niczego nie da się zmienić, dopóki się z tym nie zmierzymy.",
-      "source": "As Much Truth As One Can Bear (1962). Wikiquote."
-    },
-    {
-      "author": "Confucius",
-      "text": "To study and not think is a waste. To think and not study is dangerous.",
-      "polish": "Uczyć się bez myślenia to strata czasu. Myśleć bez uczenia się to niebezpieczeństwo.",
-      "source": "Analects, Book II. Wikiquote."
-    },
-    {
-      "author": "Søren Kierkegaard",
-      "text": "Life can only be understood backwards; but it must be lived forwards.",
-      "polish": "Życie można zrozumieć tylko patrząc wstecz, ale trzeba je przeżywać, patrząc naprzód.",
-      "source": "Journals (1843). Wikiquote."
-    },
-    {
-      "author": "Friedrich Nietzsche",
-      "text": "He who fights with monsters might take care lest he thereby become a monster.",
-      "polish": "Ten, kto walczy z potworami, powinien uważać, aby sam nie stał się potworem.",
-      "source": "Beyond Good and Evil, §146. Wikiquote."
-    },
-    {
-      "author": "Iris Murdoch",
-      "text": "Love is the extremely difficult realisation that something other than oneself is real.",
-      "polish": "Miłość to niezwykle trudne uświadomienie sobie, że istnieje coś rzeczywistego poza nami samymi.",
-      "source": "The Sublime and the Good (1959). Wikiquote."
-    },
-    {
-      "author": "Simone Weil",
-      "text": "Attention is the rarest and purest form of generosity.",
-      "polish": "Uwaga jest najrzadszą i najczystszą formą hojności.",
-      "source": "Letter to Joë Bousquet (1942). Wikiquote."
-    },
-    {
-      "author": "Bertrand Russell",
-      "text": "The fundamental cause of the trouble is that in the modern world the stupid are cocksure while the intelligent are full of doubt.",
-      "polish": "Podstawowy problem współczesnego świata polega na tym, że głupcy są absolutnie pewni siebie, podczas gdy ludzie inteligentni pełni są wątpliwości.",
-      "source": "Mortals and Others (1931–1935). Wikiquote."
-    },
-    {
-      "author": "Socrates",
-      "text": "The unexamined life is not worth living.",
-      "polish": "Życie, nad którym się nie zastanawiamy, nie jest warte przeżycia.",
-      "source": "Recorded in Plato's Apology, 38a. Ad Fontes Library."
-    },
-    {
-      "author": "Epictetus",
-      "text": "It isn't the things themselves that disturb people, but the judgements that they form about them.",
-      "polish": "To nie same wydarzenia niepokoją ludzi, lecz oceny, jakie na ich temat wydają.",
-      "source": "Enchiridion, §5. Wikiquote."
+      "author": "Marcus Aurelius",
+      "text": "What lies outside your mind has no power over it. Understand this, and you will regain your peace.",
+      "polish": "To, co znajduje się poza twoim umysłem, nie ma nad nim władzy. Zrozum to, a odzyskasz spokój.",
+      "source": "Meditations, Book VII, 2"
     },
     {
       "author": "Marcus Aurelius",
-      "text": "The universe is change; our life is what our thoughts make it.",
-      "polish": "Wszechświat jest nieustanną zmianą, a nasze życie jest tym, co uczynią z niego nasze myśli.",
-      "source": "Meditations, Book IV, §3, translated by M. H. Morgan. Wikiquote."
+      "text": "Your mind becomes like the thoughts you habitually entertain, for the soul takes on the colour of its thoughts.",
+      "polish": "Jakie są twoje codzienne myśli, taki będzie twój umysł. Dusza bowiem zabarwia się kolorem myśli.",
+      "source": "Meditations, Book V, 16"
     },
     {
-      "author": "Franz Kafka",
-      "text": "A book must be the axe for the frozen sea inside us.",
-      "polish": "Książka musi być siekierą rozbijającą zamarznięte morze w naszym wnętrzu.",
-      "source": "Letter to Oskar Pollak (1904). Wikiquote."
+      "author": "Marcus Aurelius",
+      "text": "If something external causes you distress, it is not the thing itself that troubles you, but your judgment of it. And that judgment can be changed.",
+      "polish": "Jeżeli cierpisz z powodu czegoś zewnętrznego, to nie sama rzecz cię niepokoi, lecz twój osąd na jej temat. A ten możesz zmienić.",
+      "source": "Meditations, Book VIII, 47"
     },
     {
-      "author": "Ursula K. Le Guin",
-      "text": "The only thing that makes life possible is permanent, intolerable uncertainty: not knowing what comes next.",
-      "polish": "Jedyną rzeczą, która czyni życie możliwym, jest nieustanna, nieznośna niepewność — niewiedza o tym, co wydarzy się dalej.",
-      "source": "The Left Hand of Darkness (1969). Wikiquote."
+      "author": "Marcus Aurelius",
+      "text": "Nowhere can a person find a more peaceful retreat than within their own soul.",
+      "polish": "Nigdzie człowiek nie znajdzie spokojniejszego schronienia niż we własnej duszy.",
+      "source": "Meditations, Book IV, 3"
     },
     {
-      "author": "Viktor Frankl",
-      "text": "What man actually needs is not a tensionless state but rather the striving and struggling for some goal worthy of him.",
-      "polish": "Człowiek tak naprawdę nie potrzebuje życia pozbawionego napięć, lecz dążenia i zmagania się w imię celu, który jest go wart.",
-      "source": "Man's Search for Meaning. Wikiquote."
+      "author": "Marcus Aurelius",
+      "text": "Remove the belief that you have been harmed, and the feeling of harm disappears.",
+      "polish": "Usuń przekonanie, że zostałeś skrzywdzony, a zniknie poczucie krzywdy.",
+      "source": "Meditations, Book IV, 7"
     },
     {
-      "author": "Albert Camus",
-      "text": "In the middle of winter I at last discovered that there was in me an invincible summer.",
-      "polish": "W samym środku zimy odkryłem wreszcie, że noszę w sobie niezwyciężone lato.",
-      "source": "Return to Tipasa (1954). Wikiquote."
+      "author": "Marcus Aurelius",
+      "text": "Do not act as though you were going to live ten thousand years. Death is near. While you live and have the power, be good.",
+      "polish": "Nie postępuj tak, jakbyś miał żyć dziesięć tysięcy lat. Śmierć jest blisko. Dopóki żyjesz i możesz, bądź dobrym człowiekiem.",
+      "source": "Meditations, Book IV, 17"
     },
     {
-      "author": "Rainer Maria Rilke",
-      "text": "Let everything happen to you. Beauty and terror. Just keep going. No feeling is final.",
-      "polish": "Pozwól, by spotkało cię wszystko. Piękno i groza. Po prostu idź dalej. Żadne uczucie nie trwa wiecznie.",
-      "source": "The Book of Hours, translated by Anita Barrows and Joanna Macy. OpenCosmos."
+      "author": "Marcus Aurelius",
+      "text": "No one can lose the past or the future. How can anyone lose what they do not possess?",
+      "polish": "Nikt nie może utracić przeszłości ani przyszłości. Jak bowiem można utracić coś, czego się nie posiada?",
+      "source": "Meditations, Book II, 14"
     },
     {
-      "author": "Seneca",
-      "text": "It is not that we have a short space of time, but that we waste much of it.",
-      "polish": "Nie chodzi o to, że mamy mało czasu, lecz o to, że tak wiele go marnujemy.",
-      "source": "On the Shortness of Life, Chapter 1. Wikiquote."
+      "author": "Marcus Aurelius",
+      "text": "Act, speak and think as someone who could depart from life at any moment.",
+      "polish": "Czyń wszystko, mów i myśl tak, jak człowiek, który w każdej chwili może odejść z życia.",
+      "source": "Meditations, Book II, 11"
     },
     {
-      "author": "Henry David Thoreau",
-      "text": "The cost of a thing is the amount of what I will call life which is required to be exchanged for it.",
-      "polish": "Prawdziwą ceną każdej rzeczy jest ilość naszego życia, którą musimy za nią oddać.",
-      "source": "Walden (1854). The Walden Woods Project."
+      "author": "Marcus Aurelius",
+      "text": "Perfection of character consists in living each day as if it were your last, without haste, inactivity or pretence.",
+      "polish": "Doskonałość charakteru polega na tym, by każdy dzień przeżyć jak ostatni – bez pośpiechu, bez bezczynności i bez udawania.",
+      "source": "Meditations, Book VII, 69"
     },
     {
-      "author": "Mary Oliver",
-      "text": "Tell me, what is it you plan to do with your one wild and precious life?",
-      "polish": "Powiedz mi, co zamierzasz zrobić ze swoim jedynym, dzikim i bezcennym życiem?",
-      "source": "The Summer Day. Wikiquote."
+      "author": "Marcus Aurelius",
+      "text": "Whoever seeks fame after death forgets that everyone who remembers them will also die.",
+      "polish": "Ten, kto zabiega o sławę po śmierci, zapomina, że wszyscy, którzy będą o nim pamiętać, również umrą.",
+      "source": "Meditations, Book IV, 19"
     },
     {
-      "author": "Annie Dillard",
-      "text": "How we spend our days is, of course, how we spend our lives.",
-      "polish": "Sposób, w jaki spędzamy nasze dni, jest przecież sposobem, w jaki spędzamy nasze życie.",
-      "source": "The Writing Life (1989). Wikiquote."
+      "author": "Marcus Aurelius",
+      "text": "Waste no more time discussing what a good person should be. Be one.",
+      "polish": "Nie trać więcej czasu na rozważanie, jaki powinien być dobry człowiek. Po prostu nim bądź.",
+      "source": "Meditations, Book X, 16"
     },
     {
-      "author": "James Clear",
-      "text": "Every action you take is a vote for the person you wish to become.",
-      "polish": "Każde twoje działanie jest głosem oddanym na człowieka, którym chcesz się stać.",
-      "source": "Atomic Habits (2018). Wikiquote."
+      "author": "Marcus Aurelius",
+      "text": "When you rise reluctantly in the morning, remind yourself that you are getting up to do the work of a human being. Were you created merely to lie warm beneath the blankets?",
+      "polish": "Gdy rano niechętnie wstajesz, przypomnij sobie, że budzisz się, aby wykonywać pracę człowieka. Czy zostałeś stworzony tylko po to, by leżeć w cieple pod kołdrą?",
+      "source": "Meditations, Book V, 1"
     },
     {
-      "author": "William James",
-      "text": "The art of being wise is the art of knowing what to overlook.",
-      "polish": "Sztuka mądrości polega na umiejętności rozpoznawania tego, co należy pominąć.",
-      "source": "The Principles of Psychology (1890). Wikiquote."
+      "author": "Marcus Aurelius",
+      "text": "The mind transforms obstacles into assistance. What obstructs action can advance action, and what stands in the way can become the way.",
+      "polish": "Umysł przekształca przeszkody w pomoc. To, co utrudnia działanie, może wspierać działanie, a to, co stoi na drodze, może stać się drogą.",
+      "source": "Meditations, Book V, 20"
     },
     {
-      "author": "Antoine de Saint-Exupéry",
-      "text": "Each man must look to himself to teach him the meaning of life. It is not something discovered: it is something molded.",
-      "polish": "Każdy człowiek musi sam odnaleźć w sobie odpowiedź na pytanie o sens życia. Sens nie jest czymś, co się odkrywa — jest czymś, co się tworzy.",
-      "source": "Wind, Sand and Stars (1939). Wikiquote."
+      "author": "Marcus Aurelius",
+      "text": "At every moment, concentrate on what you are doing. Perform your task with dignity, care and justice, as though it were the last act of your life.",
+      "polish": "W każdej chwili skup się na tym, co robisz. Wykonuj swoje zadanie z godnością, starannością i sprawiedliwością, jak gdyby było ostatnim w twoim życiu.",
+      "source": "Meditations, Book II, 5"
     },
     {
-      "author": "Maya Angelou",
-      "text": "When people show you who they are, believe them, the first time. Not the 29th time!",
-      "polish": "Kiedy ludzie pokazują ci, kim naprawdę są, uwierz im za pierwszym razem. Nie za dwudziestym dziewiątym!",
-      "source": "A lesson Angelou shared with Oprah Winfrey, as recounted by Winfrey. Wikiquote."
+      "author": "Marcus Aurelius",
+      "text": "Do not assume that something is impossible for a human being merely because it is difficult for you. If it is humanly possible, consider it possible for yourself.",
+      "polish": "Nie sądź, że coś jest niemożliwe dla człowieka tylko dlatego, że tobie sprawia trudność. Jeżeli jest możliwe dla człowieka, uznaj, że jest możliwe również dla ciebie.",
+      "source": "Meditations, Book VI, 19"
     },
     {
-      "author": "David Foster Wallace",
-      "text": "The really important kind of freedom involves attention, and awareness, and discipline, and effort…",
-      "polish": "Prawdziwie istotny rodzaj wolności wymaga uwagi, świadomości, dyscypliny i wysiłku…",
-      "source": "This Is Water commencement speech (2005). Wikiquote."
+      "author": "Marcus Aurelius",
+      "text": "Begin the day by telling yourself: I will meet people who are ungrateful, arrogant, deceitful and envious. Yet I cannot hate them, for we were made to work together.",
+      "polish": "Zaczynając dzień, powiedz sobie: spotkam ludzi niewdzięcznych, aroganckich, podstępnych i zawistnych. Nie mogę jednak ich nienawidzić, ponieważ zostaliśmy stworzeni do współpracy.",
+      "source": "Meditations, Book II, 1"
     },
     {
-      "author": "Michel de Montaigne",
-      "text": "The greatest thing in the world is to know how to belong to oneself.",
-      "polish": "Najwspanialszą rzeczą na świecie jest umieć należeć do samego siebie.",
-      "source": "Essays, Book I, Chapter 39. Wikiquote."
+      "author": "Marcus Aurelius",
+      "text": "The best revenge is not to become like the person who wronged you.",
+      "polish": "Najlepszą zemstą jest nie stać się podobnym do tego, kto wyrządził ci krzywdę.",
+      "source": "Meditations, Book VI, 6"
     },
     {
-      "author": "Hannah Arendt",
-      "text": "…most evil is done by people who never made up their minds to be or do either evil or good.",
-      "polish": "…większość zła wyrządzają ludzie, którzy nigdy świadomie nie zdecydowali, czy chcą być dobrzy, czy źli, ani czy chcą czynić dobro, czy zło.",
-      "source": "The Life of the Mind (1978). Wikiquote."
+      "author": "Marcus Aurelius",
+      "text": "How much more painful are the consequences of anger and irritation than the events that caused them.",
+      "polish": "O ileż dotkliwsze są skutki gniewu i rozdrażnienia niż przyczyny, które je wywołały.",
+      "source": "Meditations, Book XI, 18"
     },
     {
-      "author": "bell hooks",
-      "text": "Love is an action, a participatory emotion.",
-      "polish": "Miłość jest działaniem, uczuciem wymagającym aktywnego zaangażowania.",
-      "source": "All About Love: New Visions (2000). 11 Selected Highlights."
+      "author": "Marcus Aurelius",
+      "text": "Remember that you make many mistakes yourself and are just as human as those you judge.",
+      "polish": "Pamiętaj, że sam popełniasz wiele błędów i jesteś takim samym człowiekiem jak ci, których osądzasz.",
+      "source": "Meditations, Book XI, 18"
     },
     {
-      "author": "Frederick Douglass",
-      "text": "Power concedes nothing without a demand. It never did and it never will.",
-      "polish": "Władza nie ustępuje bez żądań. Nigdy tego nie robiła i nigdy nie będzie robić.",
-      "source": "West India Emancipation speech (1857). Wikiquote."
+      "author": "Marcus Aurelius",
+      "text": "What is not good for the hive is not good for the bee.",
+      "polish": "Co nie jest dobre dla roju, nie jest również dobre dla pszczoły.",
+      "source": "Meditations, Book VI, 54"
     },
     {
-      "author": "Toni Morrison",
-      "text": "At some point in life the world's beauty becomes enough.",
-      "polish": "W pewnym momencie życia samo piękno świata staje się wystarczające.",
-      "source": "Tar Baby (1981). Wikiquote."
+      "author": "Marcus Aurelius",
+      "text": "Do not say: how unfortunate that this happened to me. Say instead: how fortunate that, despite what happened, I can remain unbroken.",
+      "polish": "Nie mów: jakie to nieszczęście, że mnie to spotkało. Powiedz raczej: jakie to szczęście, że mimo tego, co mnie spotkało, potrafię pozostać niezłamany.",
+      "source": "Meditations, Book IV, 49"
+    },
+    {
+      "author": "Marcus Aurelius",
+      "text": "Love what happens to you and what has been woven into your fate. What could be more suited to you?",
+      "polish": "Kochaj to, co cię spotyka i co zostało wpisane w twój los. Cóż bowiem mogłoby być dla ciebie bardziej odpowiednie?",
+      "source": "Meditations, Book VII, 57"
+    },
+    {
+      "author": "Marcus Aurelius",
+      "text": "Do not let the thought of your entire life overwhelm you. With each event, ask yourself what exactly makes it so difficult to endure.",
+      "polish": "Nie pozwól, aby myśl o całym twoim życiu cię przytłoczyła. Przy każdym zdarzeniu zapytaj siebie, co właściwie jest w nim tak trudnego do zniesienia.",
+      "source": "Meditations, Book VIII, 36"
+    },
+    {
+      "author": "Marcus Aurelius",
+      "text": "Be like the rock against which the waves continually break. It stands unmoved, while the turbulent waters around it gradually subside.",
+      "polish": "Bądź jak skała, o którą nieustannie rozbijają się fale. Ona stoi niewzruszona, a wzburzone wody wokół niej stopniowo się uspokajają.",
+      "source": "Meditations, Book IV, 49"
+    },
+    {
+      "author": "Marcus Aurelius",
+      "text": "Are you afraid of change? What can come into existence without change? Is anything more natural to the universe?",
+      "polish": "Czy obawiasz się zmiany? Cóż może powstać bez zmiany? Czy istnieje coś bliższego naturze świata?",
+      "source": "Meditations, Book VII, 18"
+    },
+    {
+      "author": "Marcus Aurelius",
+      "text": "If someone can show me that I am mistaken in thought or action, I will gladly change. For I seek the truth, which has never harmed anyone.",
+      "polish": "Jeżeli ktoś potrafi wykazać, że myślę lub postępuję niewłaściwie, chętnie się zmienię. Szukam bowiem prawdy, która nigdy nikomu nie wyrządziła krzywdy.",
+      "source": "Meditations, Book VI, 21"
+    },
+    {
+      "author": "Marcus Aurelius",
+      "text": "With every action and every thought, ask yourself: is this necessary? Removing what is unnecessary brings greater tranquillity.",
+      "polish": "Przy każdej czynności i każdej myśli zapytaj siebie: czy jest to konieczne? Usunięcie tego, co zbędne, przynosi więcej spokoju.",
+      "source": "Meditations, Book IV, 24"
+    },
+    {
+      "author": "Marcus Aurelius",
+      "text": "If you have done something good and another person has benefited from it, why seek a third thing: recognition or reward?",
+      "polish": "Jeżeli uczyniłeś coś dobrego, a drugi człowiek odniósł z tego korzyść, dlaczego oczekujesz jeszcze czegoś trzeciego – uznania lub nagrody?",
+      "source": "Meditations, Book VII, 73"
+    },
+    {
+      "author": "Marcus Aurelius",
+      "text": "If it is not right, do not do it. If it is not true, do not say it.",
+      "polish": "Jeżeli coś nie jest słuszne, nie czyń tego. Jeżeli coś nie jest prawdziwe, nie mów tego.",
+      "source": "Meditations, Book XII, 17"
+    },
+    {
+      "author": "Marcus Aurelius",
+      "text": "Fear not that one day you will cease to live, but that you have not yet begun to live in accordance with nature.",
+      "polish": "Obawiaj się nie tego, że pewnego dnia przestaniesz żyć, lecz tego, że jeszcze nie zacząłeś żyć zgodnie z naturą.",
+      "source": "Meditations, Book XII, 1"
     }
   ]
 }

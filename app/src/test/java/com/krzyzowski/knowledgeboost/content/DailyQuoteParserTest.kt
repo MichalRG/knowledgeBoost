@@ -13,14 +13,14 @@ class DailyQuoteParserTest {
     private val parser = DailyQuoteParser()
 
     @Test
-    fun `the 31 supplied quotes keep their order and have authors sources and Polish translations`() {
+    fun `the 30 supplied Marcus Aurelius quotes keep their order and have authors sources and Polish translations`() {
         val quotes = parser.parse(File("src/main/assets/daily-quotes.json").readText())
 
-        assertEquals(31, quotes.size)
-        assertEquals(31, quotes.map { it.text }.toSet().size)
-        assertEquals("Richard Feynman", quotes.first().author)
-        assertEquals("Cargo Cult Science (1974). Wikiquote.", quotes.first().source)
-        assertEquals("Toni Morrison", quotes.last().author)
+        assertEquals(30, quotes.size)
+        assertEquals(30, quotes.map { it.text }.toSet().size)
+        assertTrue(quotes.all { it.author == "Marcus Aurelius" })
+        assertEquals("Meditations, Book VII, 2", quotes.first().source)
+        assertEquals("Meditations, Book XII, 1", quotes.last().source)
         assertTrue(quotes.all { it.text.isNotBlank() && it.author.isNotBlank() && it.source.isNotBlank() })
         assertTrue(quotes.all { !it.polish.isNullOrBlank() })
     }
